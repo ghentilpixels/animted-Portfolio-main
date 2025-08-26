@@ -125,7 +125,7 @@ export default function ContactPage() {
                   <Mail className="text-purple-400" size={24} />
                   <div>
                     <p className="font-semibold">Email</p>
-                    <p className="text-purple-200">codewithfarhad@gmail.com</p>
+                    <p className="text-purple-200">okrahjackson@gmail.com</p>
                   </div>
                 </motion.div>
 
@@ -136,7 +136,7 @@ export default function ContactPage() {
                   <Phone className="text-purple-400" size={24} />
                   <div>
                     <p className="font-semibold">Phone</p>
-                    <p className="text-purple-200">+1 (555) 123-4567</p>
+                    <p className="text-purple-200">+1 (555) 129-9567</p>
                   </div>
                 </motion.div>
 
